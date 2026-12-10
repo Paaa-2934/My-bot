@@ -383,4 +383,5 @@ def _start_health():
 _th.Thread(target=_start_health, daemon=True).start()
 
 if __name__ == "__main__":
-    client.run("TOKEN")
+    client.run(token)
+    
